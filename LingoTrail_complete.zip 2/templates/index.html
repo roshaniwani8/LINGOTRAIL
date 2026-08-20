@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>LingoTrail — Learn by doing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<div id="toastRegion" class="toast-region" aria-live="polite"></div>
+
+<div id="appShell" class="app-shell">
+  <aside class="sidebar" aria-label="Main navigation">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">LT</div>
+      <div><strong>LingoTrail</strong><span>learn by doing</span></div>
+    </div>
+
+    <nav class="nav-list">
+      <button class="nav-item active" data-view="dashboard"><span>⌂</span>Dashboard</button>
+      <button class="nav-item" data-view="learn"><span>◈</span>Learning Path</button>
+      <button class="nav-item" data-view="practice"><span>✦</span>Practice</button>
+      <button class="nav-item" data-view="progress"><span>◒</span>Progress</button>
+      <button class="nav-item" data-view="profile"><span>○</span>Profile</button>
+    </nav>
+
+    <div class="sidebar-footer">
+      <button class="nav-item" data-view="settings"><span>⚙</span>Settings</button>
+      <div class="mini-status"><span id="networkDot"></span><span id="networkText">Ready</span></div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button id="mobileMenu" class="icon-button" aria-label="Open navigation">☰</button>
+      <div class="top-course">
+        <span id="courseEmoji">🇰🇷</span>
+        <div><small>Learning</small><strong id="courseName">Korean</strong></div>
+      </div>
+      <div class="top-stats">
+        <div class="stat-pill"><span>🔥</span><strong id="streakValue">0</strong><small>days</small></div>
+        <div class="stat-pill"><span>⚡</span><strong id="xpValue">0</strong><small>XP</small></div>
+        <div class="stat-pill"><span>🪙</span><strong id="coinsValue">100</strong></div>
+        <div class="stat-pill hearts"><span>♥</span><strong id="heartsValue">5</strong></div>
+      </div>
+    </header>
+
+    <div id="offlineBanner" class="offline-banner hidden">The server is unavailable. Your current screen is still usable, but saving progress is paused.</div>
+    <section id="viewRoot" class="view-root"></section>
+  </main>
+</div>
+
+<div id="lessonModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="lessonTitle">
+  <div class="lesson-panel">
+    <div class="lesson-header">
+      <button id="closeLesson" class="icon-button" aria-label="Close lesson">×</button>
+      <div class="lesson-progress"><div id="lessonProgressBar"></div></div>
+      <div class="lesson-heart">♥ <span id="lessonHearts">5</span></div>
+    </div>
+    <div id="lessonContent" class="lesson-content"></div>
+  </div>
+</div>
+
+<script src="/static/js/speech.js"></script>
+<script src="/static/js/gamification.js"></script>
+<script src="/static/js/progress.js"></script>
+<script src="/static/js/lessons.js"></script>
+<script src="/static/js/app.js"></script>
+</body>
+</html>
