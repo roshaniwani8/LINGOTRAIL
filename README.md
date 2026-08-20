@@ -26,5 +26,22 @@ The goal is to reduce the barrier of difficult or intimidating language-learning
 - Flask
 - HTML
 - CSS
+
+- ## ⚙️ How It Works
+
+1. Open LingoTrail in a web browser.
+2. Choose a learning activity.
+3. Complete short interactive exercises.
+4. Practice vocabulary, sentences, listening, and pronunciation.
+5. Use quizzes to reinforce what you learned.
+6. Continue through different activities at your own pace.
+
+## 🚀 Run Locally
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/roshaniwani8/LINGOTRAIL.git
+cd LINGOTRAIL
 - JavaScript
 - SQLite
