@@ -37,9 +37,18 @@ The goal is to reduce the barrier of difficult or intimidating language-learning
 6. Continue through different activities at your own pace.
 
 ## 🚀 Run Locally
+## ⚙️ How It Works
 
-### 1. Clone the repository
+1. Open LingoTrail in a web browser.
+2. Choose a learning activity.
+3. Complete interactive exercises.
+4. Practice vocabulary, sentences, listening, and pronunciation.
+5. Use quizzes to reinforce learning.
+6. Continue learning at your own pace.
 
+## 🌐 Live Demo
+
+https://lingotrail-4.onrender.com
 ```bash
 git clone https://github.com/roshaniwani8/LINGOTRAIL.git
 cd LINGOTRAIL
